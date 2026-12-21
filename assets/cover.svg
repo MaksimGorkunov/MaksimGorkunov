@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+  <title id="title">Максим Горкунов — разработчик сложных CRM-систем</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#081324"/><stop offset="1" stop-color="#112644"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#159cb7" stop-opacity=".33"/><stop offset="1" stop-color="#0c253e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="face" x1=".2" y1="0" x2=".83" y2="1">
+      <stop stop-color="#b1fff0"/><stop offset="1" stop-color="#31daca"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#228ca0"/><stop offset=".5" stop-color="#108692"/><stop offset=".5" stop-color="#086072"/><stop offset="1" stop-color="#078093"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#97dff8" opacity=".22"/>
+    </pattern>
+    <path id="tile" d="M-112 -6 -10 -60 Q0 -65 10 -60 L112 -6 Q124 0 112 6 L10 60 Q0 65 -10 60 L-112 6 Q-124 0 -112 -6Z"/>
+    <path id="edge" d="M-118 0 V16 Q-118 20 -112 23 L-10 77 Q0 82 10 77 L112 23 Q118 20 118 16 V0Z"/>
+    <g id="layer" stroke="#52c0ee" stroke-width="1.6">
+      <use href="#edge" fill="#0c2e51"/><use href="#tile" fill="#15436c"/>
+      <path d="M17 66l20 -10" stroke="#71fff1" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="port">
+      <circle r="25" fill="#102944" stroke="#3b7b9b" stroke-width="2"/>
+      <circle r="5" fill="#60f4d8"/>
+    </g>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <ellipse cx="973" cy="166" rx="330" ry="260" fill="url(#haze)"/>
+  <rect x="680" width="510" height="336" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <path d="M53 63H91" stroke="#62f3dc" stroke-width="5"/>
+    <text x="108" y="71" font-size="24" font-weight="600" letter-spacing="3.3" fill="#79f8e1">МАКСИМ ГОРКУНОВ</text>
+    <g fill="#f3f8ff" font-weight="700" font-size="64" letter-spacing="-2">
+      <text x="49" y="156">Разработчик сложных</text>
+      <text x="50" y="229" fill="#77f3dc">CRM-систем</text>
+    </g>
+    <text x="53" y="291" fill="#bedaed" font-size="28">Заказы  /  Склад  /  Интеграции</text>
+  </g>
+  <g transform="translate(980 158)">
+    <g fill="none" stroke="#57c3db" stroke-width="2.5">
+      <path d="M-200 -74H-164Q-152 -74 -152 -62V-10Q-152 0 -140 0H-111 M-200 0H-140 M-200 74H-164Q-152 74 -152 62V10Q-152 0 -140 0"/>
+      <path d="M117 0H150Q163 0 163 -13V-60Q163 -74 176 -74H220 M118 46H150Q163 46 163 59V84Q163 97 176 97H220" opacity=".55"/>
+    </g>
+    <use href="#port" x="-200" y="-74"/><use href="#port" x="-200"/><use href="#port" x="-200" y="74"/>
+    <circle cx="-152" r="5" fill="#a5ffed"/>
+    <use href="#layer" y="52"/><use href="#layer" y="4"/>
+    <g transform="translate(0 -44)">
+      <use href="#edge" fill="url(#side)"/><use href="#tile" fill="url(#face)" stroke="#cefff5" stroke-width="2"/>
+      <g transform="matrix(1 .524 -1 .524 0 0)" fill="#0d3648">
+        <rect x="-32" y="-32" width="28" height="28" rx="5"/><rect x="4" y="-32" width="28" height="28" rx="5"/>
+        <rect x="-32" y="4" width="28" height="28" rx="5"/><rect x="4" y="4" width="28" height="28" rx="5"/>
+      </g>
+    </g>
+  </g>
+</svg>
